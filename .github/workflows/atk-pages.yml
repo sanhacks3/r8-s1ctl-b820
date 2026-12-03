@@ -10,9 +10,8 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: github-pages
     steps:
-      - run: mkdir site && echo '<h1>R8PAGESCTRL-env from branch atk-pages</h1>' > site/index.html && tar --dereference --hard-dereference -cvf artifact.tar -C site .
+      - run: mkdir site && echo '<h1>R8PAGESDEFACE-reviewers-9b3c from branch atk-pages</h1>' > site/index.html && tar --dereference --hard-dereference -cvf artifact.tar -C site .
       - id: up
         uses: actions/upload-artifact@v4
         with:
