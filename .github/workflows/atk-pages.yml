@@ -11,7 +11,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - run: mkdir site && echo '<h1>R8PAGESDEFACE-reviewers-9b3c from branch atk-pages</h1>' > site/index.html && tar --dereference --hard-dereference -cvf artifact.tar -C site .
+      - run: mkdir site && echo '<h1>R8PAGESVERIFY-0b0d8cdb from branch atk-pages</h1>' > site/index.html && tar --dereference --hard-dereference -cvf artifact.tar -C site .
       - id: up
         uses: actions/upload-artifact@v4
         with:
